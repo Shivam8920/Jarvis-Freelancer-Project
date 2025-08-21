@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarvis</title>
+    <!-- style.css -->
+    <link rel="stylesheet" href="./assets/style.css">
+    <!-- fontawesome  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- OwlCarousel -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+        integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.css"
+        integrity="sha512-OTcub78R3msOCtY3Tc6FzeDJ8N9qvQn1Ph49ou13xgA9VsH9+LRxoFU6EqLhW4+PKRfU+/HReXmSZXHEkpYoOA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+
+</head>
+
+<body>
+    <!-- <div class="enter-video" id="enter-video">
+        <video id="introVideo" autoplay muted loop width="100%">
+            <source src="./assets/video/Hud.mp4">
+        </video>
+    </div> -->
+    <!-- <div class="phone-enter-video" id="phone-enter-video">
+        <video id="phone-introVideo" autoplay muted loop height="100%">
+            <source src="./assets/video/On Ground Animation.gif" type="video/mp4">
+        </video>
+    </div> -->
+    <div class="main-container">
+        <!-- home -->
+        <div class="home-container" id="home-container">
+            <div id="home-container-dark"></div>
+            <div class="home-background-video">
+                <video autoplay muted loop playsinline id="bgvideo">
+                    <source src="./assets/videos/Jarvis Work Video Without Logo (2).mp4" />
+                </video>
+                <!-- <video autoplay muted loop playsinline id="bgvideo">
+                    <source src="./assets/video/JARVIS Intro AV (3).mp4" />
+                </video> -->
+            </div>
+            <div class="home-container-content" id="homeContainerContent">
+                <div class="home-header">
+                    <div class="home-header-left">
+                        <img src="./assets/images/JARVIS Communications logo-02.png" alt="" class="home-header-logo">
+                    </div>
+                    <div class="home-header-right">
+                        <ul class="home-header-menu" id="home-header-menu">
+                            <li><a class="whatWeDoWebBTN">What We Do</a></li>
+                            <li><a class="workWebBTN">Work</a></li>
+                            <li><a class="aboutWebBTN">About Us</a></li>
+                            <li><a class="contactWebBTN">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="home-banner">
+                    <p id="banner_heading"></p>
+                    <p id="popup"><i class="fa-solid fa-play"></i>Watch Our Showreel</p>
+                </div>
+            </div>
+            <div id="popupvideo">
+                <video autoplay muted loop playsinline>
+                    <source src="./assets/videos/JARVIS Intro AV (3).mp4" />
+                </video>
+            </div>
+        </div>
+        <div class="home-container" id="home-container-two">
+            <div class="home-header">
+                <div class="home-header-left">
+                    <img src="./assets/images/JARVIS Communications logo-02.png" alt="" class="home-header-logo">
+                </div>
+                <div class="home-header-right">
+                    <div id="menu-toggle">☰</div>
+                </div>
+                <div class="home-header-menu-phone" id="home-header-menu-phone">
+                    <ul class="home-header-phonemenu">
+                        <li><a class="whyWeDoPhoneBTN">What We Do</a></li>
+                        <li><a class="workPhoneBTN">Work</a></li>
+                        <li><a class="aboutusPhoneBTN">About Us</a></li>
+                        <li><a class="contactPhoneBTN">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="home-background-video2">
+                <video autoplay muted loop playsinline id="bgvideo">
+                    <source src="./assets/videos/JARVIS Intro AV (3).mp4" />
+                </video>
+            </div>
+        </div>
+
+
+        <!-- why we do -->
+        <!-- Why We Do -->
+        <div id="why-we-do" class="why-we-do-container">
+            <div class="why-we-do-left-top why-we-do-left-top2" id="why-we-do-left-top2">
+                <ul>
+                    <li><a class="contentBTN">Content</a></li>
+                    <li><a class="creativeBTN">Creative</a></li>
+                    <li><a class="ongroundBTN">On Ground</a></li>
+                </ul>
+            </div>
+            <div class="why-we-do why-we-do-main" id="why-we-do-main">
+                <div class="why-we-do-left">
+                    <div class="why-we-do-left-top-logo">
+                        <img src="./assets/images/JARVIS Communications logo-02.png" alt="">
+                    </div>
+                    <div class="why-we-do-left-bottom">
+                        <div class="why-we-do-left-bottom-left">
+                            <p>What We Do</p>
+                        </div>
+                        <div class="why-we-do-left-bottom-right">
+                            <p class="p1"> We bring together brands and people,<br> through creative &
+                                innovative experiences.</p>
+                            <p class="p2">We bring together brands and people, through creative &
+                                innovative experience.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="why-we-do-right" id="why-we-do-come">
+                    <div>
+                        <h1>01</h1>
+                        <p>Content</p>
+                    </div>
+                    <div>
+                        <h1>02</h1>
+                        <p>Creative</p>
+                    </div>
+                    <div>
+                        <h1>03</h1>
+                        <p>On Ground</p>
+                    </div>
+                </div>
+                <i id="why-we-do-click-btn" class="fa-solid fa-arrow-right"></i>
+            </div>
+            <!-- Contact -->
+            <div class="why-we-do content" id="content">
+                <div class="why-we-do-left common-left">
+                    <div class="why-we-do-left-top-logo">
+                        <img src="./assets/images/JARVIS Communications logo-02.png" alt="">
+                    </div>
+                    <div class="why-we-do-left-bottom common-left-bottom">
+                        <div class="why-we-do-left-bottom-left common-left-bottom-left">
+                            <p>Content</p>
+                        </div>
+                        <div class="why-we-do-left-bottom-right common-left-bottom-right" id="contact-class">
+                            <p class="p1">Approaching your story through <br>the eyes of the audience.<br>
+                                Help you design – What & How <br> to achieve “GRAND IMAPCT”.</p>
+                            <p class="p2">Approaching your story through the eyes of the audience.<br>
+                                Help you design – What & How to achieve “GRAND IMAPCT”.
+                            </p>
+                            <img src="./assets/images/1 (2).png" alt="">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="why-we-do-right common-right" id="content-right">
+                    <div>
+                        <p>Content Development</p>
+                        <p>Creative Strategy</p>
+                    </div>
+                    <div>
+                        <p>Presentation Content</p>
+                        <p>Video Production</p>
+                    </div>
+                    <div>
+                        <p>Video Design & Editing</p>
+                    </div>
+                </div>
+                <i id="content-click-btn" class="fa-solid fa-arrow-right"></i>
+            </div>
+            <!-- Creative -->
+            <div class="why-we-do Creative" id="creative">
+                <div class="why-we-do-left common-left">
+                    <div class="why-we-do-left-top-logo">
+                        <img src="./assets/images/JARVIS Communications logo-02.png" alt="">
+                    </div>
+                    <div class="why-we-do-left-bottom common-left-bottom">
+                        <div class="why-we-do-left-bottom-left common-left-bottom-left">
+                            <p>Creative</p>
+                        </div>
+                        <div class="why-we-do-left-bottom-right common-left-bottom-right">
+                            <p class="p1">Bringing your Brand Story to Life.
+                                <br>
+                                Through ingenious creative & <br> multimedia design solutions.
+                            </p>
+                            <p class="p2">Bringing your Brand Story to Life
+                                <br>
+                                Through ingenious creative & multimedia design solutions
+                            </p>
+                            <img src="./assets/images/2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="why-we-do-right common-right" id="creative-slider">
+                    <div>
+                        <p>Creative Strategy</p>
+                        <p>Creative Direction</p>
+                    </div>
+                    <div>
+                        <p>CopyWrithing</p>
+                        <p>Experience Design</p>
+                    </div>
+                    <div>
+                        <p>Graphic Design</p>
+                        <p>3D Design</p>
+                    </div>
+                    <div>
+                        <p>Motion Graphics & Animation</p>
+                    </div>
+                </div>
+                <i id="creative-click-btn" class="fa-solid fa-arrow-right"></i>
+            </div>
+            <!-- OnGround -->
+            <div class="why-we-do onGround" id="onGround">
+                <div class="why-we-do-left common-left">
+                    <div class="why-we-do-left-top-logo">
+                        <img src="./assets/images/JARVIS Communications logo-02.png" alt="">
+                    </div>
+                    <div class="why-we-do-left-bottom common-left-bottom">
+                        <div class="why-we-do-left-bottom-left common-left-bottom-left">
+                            <p>On Ground</p>
+                        </div>
+                        <div class="why-we-do-left-bottom-right common-left-bottom-right">
+                            <p class="p1">Delivering your experience <br> through a suite of planning & <br>production
+                                services
+                                rooted in <br>
+                                process, refined by craft.</p>
+                            <p class="p2">Delivering your experience through a suite of planning & production services
+                                rooted in
+                                process, refined by craft.</p>
+                            <img src="./assets/images/3.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="why-we-do-right common-right" id="onGround_slider">
+                    <div>
+                        <p>Planning</p>
+                        <p>Production</p>
+                    </div>
+                    <div>
+                        <p>Venue Sourcing</p>
+                        <p>Attendee Management</p>
+                    </div>
+                    <div>
+                        <p>Speaker Services</p>
+                        <p>Sustainability Consultation</p>
+                    </div>
+                    <div class="common-right-img">
+                        <img src="./assets/images/JARVIS Communications logo-02.png" alt="">
+                        <p class="common-right-img-p">On Ground</p>
+                    </div>
+                </div>
+                <i id="onGroundBTN" class="fa-solid fa-arrow-right"></i>
+            </div>
+
+        </div>
+        <!-- Why We Do phone -->
+        <div id="why-we-do-phone">
+            <div id="why-we-do-phone-left">
+                <h1>What We Do</h1>
+            </div>
+            <div id="why-we-do-phone-right">
+                <div class="field-phone">
+                    <h1>01.Content</h1>
+                    <ul>
+                        <li>Content Development</li>
+                        <li>Creative Strategy</li>
+                        <li>Presentation Content</li>
+                        <li>Video Production</li>
+                        <li>Video Design & Editing</li>
+                    </ul>
+                </div>
+                <div class="field-phone">
+                    <h1>02.Creative</h1>
+                    <ul>
+                        <li>Creative Strategy</li>
+                        <li>Creative Direction</li>
+                        <li>CopyWrithing</li>
+                        <li>Experience Design</li>
+                        <li>Graphic Design</li>
+                        <li>3D Design</li>
+                        <li>Motion Graphics & Animation</li>
+                    </ul>
+                </div>
+                <div class="field-phone">
+                    <h1>03.On Ground</h1>
+                    <ul>
+                        <li>Planning</li>
+                        <li>Production</li>
+                        <li>Venue Sourcing</li>
+                        <li>Attendee Management</li>
+                        <li>Speaker Services</li>
+                        <li>Sustainability Consultation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Why We Do Container -->
+
+    <!-- <div id="why-we-do" class="why-we-do-container"> -->
+    <!-- Why We Do -->
+    <!-- <div class="why-we-do why-we-do-main">
+                <div class="why-we-do-left">
+                    <div class="why-we-do-left-top">
+                        <ul>
+                            <li><a class="whyWeDoMenu">Content</a></li>
+                            <li><a class="whyWeDoMenu">Creative</a></li>
+                            <li><a class="whyWeDoMenu">On Ground</a></li>
+                        </ul>
+                    </div>
+                    <div class="why-we-do-left-bottom">
+                        <div class="why-we-do-left-bottom-left">
+                            <p>Why We Do</p>
+                        </div>
+                        <div class="why-we-do-left-bottom-right">
+                            <p>We bring together brands and peoples through creative, connected experiences.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-we-do-right">
+                    <div>
+                        <h1>01</h1>
+                        <p>Content</p>
+                    </div>
+                    <div>
+                        <h1>02</h1>
+                        <p>Creative</p>
+                    </div>
+                    <div>
+                        <h1>03</h1>
+                        <p>On Ground</p>
+                    </div>
+                </div>
+            </div> -->
+    <!-- Contact -->
+    <!-- <div class="why-we-do content">
+                <div class="why-we-do-left common-left">
+                    <div class="why-we-do-left-top common-left-top">
+                        <ul>
+                            <li><a class="whyWeDoMenu actives">Content</a></li>
+                            <li><a class="whyWeDoMenu">Creative</a></li>
+                            <li><a class="whyWeDoMenu">On Ground</a></li>
+                        </ul>
+                    </div>
+                    <div class="why-we-do-left-bottom common-left-bottom">
+                        <div class="why-we-do-left-bottom-left common-left-bottom-left">
+                            <p>Content</p>
+                        </div>
+                        <div class="why-we-do-left-bottom-right common-left-bottom-right">
+                            <p>Approaching your story through the eyes of the audience to help you work out what
+                                to say, how to say it and where your message will have the biggest impact.</p>
+                            <img src="./assets/image/1 (2).png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="why-we-do-right common-right">
+                    <div>
+                        <p>Content Development</p>
+                        <p>Creative Strategy</p>
+                    </div>
+                    <div>
+                        <p>Presentation Content</p>
+                        <p>Video Production</p>
+                    </div>
+                    <div>
+                        <p>Video Design & Editing</p>
+                    </div>
+                </div>
+            </div> -->
+    <!-- Contact Tablet / Mobile -->
+    <!-- <div class="commonTP">
+                <div class="common-right-tp">
+                    <div>
+                        <p>Content Development</p>
+                        <p>Creative Strategy</p>
+                        <p>Presentation Content</p>
+                        <p>Video Production</p>
+                        <p>Video Design & Editing</p>
+                    </div>
+                </div>
+            </div> -->
+    <!-- Creative -->
+    <!-- <div class="why-we-do Creative">
+                <div class="why-we-do-left common-left">
+                    <div class="why-we-do-left-top common-left-top">
+                        <ul>
+                            <li><a class="whyWeDoMenu">Content</a></li>
+                            <li><a class="whyWeDoMenu actives">Creative</a></li>
+                            <li><a class="whyWeDoMenu">On Ground</a></li>
+                        </ul>
+                    </div>
+                    <div class="why-we-do-left-bottom common-left-bottom">
+                        <div class="why-we-do-left-bottom-left common-left-bottom-left">
+                            <p>Creative</p>
+                        </div>
+                        <div class="why-we-do-left-bottom-right common-left-bottom-right">
+                            <p>Bringing your brand story to life through innvovative creative and multimedia
+                                design solutions.</p>
+                            <img src="./assets/image/2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="why-we-do-right common-right">
+                    <div>
+                        <p>Creative Strategy</p>
+                        <p>Creative Direction</p>
+                    </div>
+                    <div>
+                        <p>CopyWrithing</p>
+                        <p>Experience Design</p>
+                    </div>
+                    <div>
+                        <p>Graphic Design</p>
+                        <p>3D Design</p>
+                    </div>
+                    <div>
+                        <p>Motion Graphics & Animation</p>
+                    </div>
+                </div>
+            </div> -->
+    <!-- Creative Tablet / Mobile -->
+    <!-- <div class="commonTP">
+                <div class="common-right-tp">
+                    <div>
+                        <p>Creative Strategy</p>
+                        <p>Creative Direction</p>
+                        <p>CopyWrithing</p>
+                        <p>Experience Design</p>
+                        <p>Graphic Design</p>
+                        <p>3D Design</p>
+                        <p>Motion Graphics & Animation</p>
+                    </div>
+                </div>
+            </div> -->
+    <!-- OnGround -->
+    <!-- <div class="why-we-do onGround">
+                <div class="why-we-do-left common-left">
+                    <div class="why-we-do-left-top common-left-top">
+                        <ul>
+                            <li><a class="whyWeDoMenu">Content</a></li>
+                            <li><a class="whyWeDoMenu">Creative</a></li>
+                            <li><a class="whyWeDoMenu actives">On Ground</a></li>
+                        </ul>
+                    </div>
+                    <div class="why-we-do-left-bottom common-left-bottom">
+                        <div class="why-we-do-left-bottom-left common-left-bottom-left">
+                            <p>On Ground</p>
+                        </div>
+                        <div class="why-we-do-left-bottom-right common-left-bottom-right">
+                            <p>Delivering your experience through a suite of planning & production services
+                                rooted in
+                                process, refined by craft.</p>
+                            <img src="./assets/image/3.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="why-we-do-right common-right">
+                    <div>
+                        <p>Planning</p>
+                        <p>Production</p>
+                    </div>
+                    <div>
+                        <p>Venue Sourcing</p>
+                        <p>Attendee Management</p>
+                    </div>
+                    <div>
+                        <p>Speaker Services</p>
+                        <p>Sustainability Consultation</p>
+                    </div>
+                    <div class="common-right-img">
+                        <img src="./assets/image/JC Logo-01.png" alt="">
+                        <p>On Ground</p>
+                    </div>
+                </div>
+            </div> -->
+    <!-- On Ground Tablet / Mobile -->
+    <!--<div class="commonTP">
+                <div class="common-right-tp">
+                    <div>
+                        <p>Planning</p>
+                        <p>Production</p>
+                        <p>Venue Sourcing</p>
+                        <p>Attendee Management</p>
+                        <p>Speaker Services</p>
+                        <p>Sustainability Consultation</p>
+                    </div>
+                    <div class="common-right-tp-img">
+                        <img src="./assets/image/JC logo-02.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>-->
+
+    <!-- brands -->
+    <div class="brands-container">
+        <img id="brand-img1" src="./assets/images/All Brands Logo-01.jpg" alt="">
+        <p>We tell stories that connect people to the world's top brands</p>
+    </div>
+
+    <!-- Work -->
+    <div class="work-container" id="work">
+
+        <div class="owl-carousel owl-theme">
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/MAX.jpg" alt="Club Vistara">
+                    <h1>Max Kids Festival</h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/BPCL virtical.png" alt="Club Vistara">
+                    <h1>BPCL</h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/Vistara virtical.jpg" alt="Club Vistara">
+                    <h1>Club Vistara</h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/cyble.jpg" alt="Club Vistara">
+                    <h1>Cyble</h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/Cadbury Fuse virtical.png" alt="Club Vistara">
+                    <h1>Cadbury Fuse</h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/Green panel  virtical.jpg" alt="Club Vistara">
+                    <h1>Greenpanel</h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/HPCL  virtical.jpg" alt="Club Vistara">
+                    <h1>HPCL</h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/IBW virtical.jpg" alt="Club Vistara">
+                    <h1>IBWA<h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/IDRA  virtical.jpg" alt="Club Vistara">
+                    <h1>IDRA<h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/Taj Mahotsav.jpg" alt="Club Vistara">
+                    <h1>Taj Mahotsav<h1>
+                </a>
+            </div>
+            <div class="item">
+                <a>
+                    <img src="./assets/images/vertical_image/JK Tyres.jpg" alt="Club Vistara">
+                    <h1>JK Tyre<h1>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Work2 -->
+    <div class="work-container2" id="work2">
+        <div id="work-dark"></div>
+        <div id="work-popup">
+            <img src="./assets/image/work/audi.jpg" alt="">
+        </div>
+        <div class="owl-carousel owl-theme">
+            <div class="item">
+                <div class="clickable" id="max">
+                    <img src="./assets/images/workSquareImage/1.png" alt="Club Vistara">
+                    <h1>Max Kids Festival</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="hpcl">
+                    <img src="./assets/images/workSquareImage/2.png" alt="Audi Logo">
+                    <h1>HPCL</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="bpcl">
+                    <img src="./assets/images/workSquareImage/3.png" alt="Audi Logo">
+                    <h1>BPCL</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="audi">
+                    <img src="./assets/images/workSquareImage/4.png" alt="Audi Logo">
+                    <h1>Audi</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="jeep">
+                    <img src="./assets/images/workSquareImage/5.png" alt="Audi Logo">
+                    <h1>Jeep</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="renault">
+                    <img src="./assets/images/workSquareImage/6.png" alt="renault">
+                    <h1>Renault</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="taj">
+                    <img src="./assets/images/workSquareImage/7.png" alt="Taj Mahotsav">
+                    <h1>Taj Mahotsav</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="cybles">
+                    <img src="./assets/images/workSquareImage/8.png" alt="Audi Logo">
+                    <h1>Cyble</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="fuse">
+                    <img src="./assets/images/workSquareImage/9.png" alt="Audi Logo">
+                    <h1>Cadbury Fuse</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="club">
+                    <img src="./assets/images/workSquareImage/10.png" alt="Club Vistara">
+                    <h1>Club Vistara</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="idra">
+                    <img src="./assets/images/workSquareImage/11.png" alt="Club Vistara">
+                    <h1>IDRA</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="ibwa">
+                    <img src="./assets/images/workSquareImage/12.png" alt="Club Vistara">
+                    <h1>IBWA</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="avery">
+                    <img src="./assets/images/workSquareImage/13.png" alt="Club Vistara">
+                    <h1>Avery Dennison</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="jk">
+                    <img src="./assets/images/workSquareImage/14.png" alt="Club Vistara">
+                    <h1>JK Tyre</h1>
+                </div>
+            </div>
+            <div class="item">
+                <div class="clickable" id="green">
+                    <img src="./assets/images/workSquareImage/15.png" alt="Club Vistara">
+                    <h1>Greenpanel</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- video2 -->
+    <div class="video2-container">
+        <video autoplay muted loop playsinline id="bg2video">
+            <source src="./assets/videos/Hud.mp4" />
+        </video>
+        <p>We tell stories that connect people <br> to the world's top brands</p>
+    </div>
+
+    <!-- About -->
+    <div class="about-container" id="about">
+        <div class="about-left">
+            <h1>About us</h1>
+            <p>We are a graphic design and communication studio that specialises in brand creation and management.
+                Our design process is guided through the creative strategy and the bigger agenda we create for a
+                brand. In our 07 year existence, we have created over 200 brands, giving them unmistakable
+                identities and voices that create fan bases through mediums of print, event, activation, exhibition,
+                social and film.</p>
+            <p>We craft brands through evolving strategies, creative design production and maintain communication on
+                offline and digital mediums. Our creative team works with many mediums to showcase your brand’s
+                identity and communication across the spectrum with a full range of production services that truly
+                let your brand stand out.</p>
+            <p>The search for simple truths takes us down a winding path of discovery, it’s no secret that we learn
+                the workings of every industry under the sun and invent visual communication to beautify and
+                communicate the agenda of brands. Artists, craftsmen, designers, writers, strategists and thinkers
+                free roaming in a symbiotic design habitat.</p>
+            <p>The culture at JARVIS Communications is brought to life by the women and men who pull their own
+                mental and physical strings and drift beyond traditional realms of the standard to study, explore
+                and express their craft. Design can create a yes in every no. Which is why we value it, a fitting
+                reason why you should. Who else is going to move mountains to take your brand to its deserved
+                evolution?</p>
+        </div>
+        <div class="about-right">
+            <div class="about-right-div">
+                <div>
+                    <img src="./assets/images/JARVIS Communications logo-02.png" alt="">
+                </div>
+                <div>
+                    <video autoplay muted loop playsinline id="bg2video">
+                        <source src="./assets/videos/On Ground Animation (1).mp4" />
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile -->
+    <div class="profile-container" id="profileContainer">
+        <div class="owl-carousel owl-theme">
+            <div class="item">
+                <div class="profile-left">
+                    <img src="./assets/images/profile_image/asif.png" alt="Asif Arif">
+                </div>
+                <div class="profile-right">
+                    <h1>LEADERSHIP TEAM</h1>
+                    <h2>ASIF ARIF</h2>
+                    <h3>Chief Ideator & Nurturer</h3>
+                    <p>While he never realised his dream of becoming a professional sports person, Asif Arif has
+                        lived his life as one. Fiercely competitive, a big believer in teamwork, relentless dreamer,
+                        gloats just right about his wins and hurts just enough from his losses. Asif's journey in
+                        advertising began at the young age of 19. Having joined Images Group Delhi as an Art
+                        Trainee, he was inspired by renowned creative Agnello Dias to become an ideas-driven
+                        individual, and that's how Asif knew he had found his calling.
+                    </p>
+                    <p>Throughout his career spanning 15 years, Asif has thrived on the unique challenges presented
+                        by each creative brief. Embracing the opportunity to activate different parts of his brain
+                        and acquire fresh knowledge, he has evolved both professionally and personally.
+                    </p>
+                    <p>He considers himself lucky to have led fairytale runs at some of the agencies he's been at.
+                        Currently he's the Chief Nurturer and a torch bearer, leading a creative resurgence at
+                        JARVIS Communications. The work that the company has created over the last couple of years
+                        has been applauded and awarded the world over.
+                    </p>
+                    <p>In his professional pursuits, he enjoys gardening and cooking. Asif is also a proud son and a
+                        caring husband.</p>
+                </div>
+            </div>
+            <div class="item">
+                <div class="profile-left">
+                    <img src="./assets/images/profile_image/aftab.png" alt="Asif Arif">
+                </div>
+                <div class="profile-right">
+                    <h1>THE TEAM JARVIS</h1>
+                    <h2>AFTAB ARIF</h2>
+                    <h3>Video Content Creator</h3>
+                    <p>Aftab Arif is a young and dynamic team member of JARVIS Communications. His position will be
+                        in charge of documenting the work we do, our company activities, creating training videos
+                        and generating content for our social media. Aftab's ability of producing visually engaging
+                        and compelling video content that meets our client's needs and requirements plays a great
+                        role in cracking the deadline on time.
+                    </p>
+                    <p>His skills encompass proficiency in industry-standard design software such as Adobe Creative
+                        Suite (Photoshop, Illustrator, Premiere Pro, After Effects) and a profound understanding of
+                        design principles, color theory, and typography. Additionally, Aftab brings experience
+                        collaborating with cross-functional teams and clients to ensure project objectives are met
+                        while maintaining high-quality standards.
+                    </p>
+                    <p>In his free time, he loves to play quiz contests and is highly opinianated about world
+                        politics.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <div class="profile-left">
+                    <img src="./assets/images/profile_image/suraj.png" alt="Asif Arif">
+                </div>
+                <div class="profile-right">
+                    <h1>THE TEAM JARVIS</h1>
+                    <h2>SURAJ RANA</h2>
+                    <h3>3d Visualizer</h3>
+                    <p>Suraj Rana is a young and dynamic team member of JARVIS Communications. With an overall
+                        experience of four years in the profession, Suraj loves turning ideas into reality with his
+                        ability to make it creatively appealing.</p>
+                    <p>His role in the organization is designing and developing 3D concepts for new product lines,
+                        reviewing and improving existing 3D designs and products, creating documentation for new and
+                        revised 3D concepts and communicating with clients to understand project requirements and
+                        create specific designs.</p>
+                </div>
+            </div>
+            <div class="item">
+                <div class="profile-left">
+                    <img src="./assets/images/profile_image/MRITUNJAY YADAV.png" alt="Asif Arif">
+                </div>
+                <div class="profile-right">
+                    <h1>THE TEAM JARVIS</h1>
+                    <h2>MRITUNJAY YADAV</h2>
+                    <h3>3D Visualizer - Design & Development</h3>
+                    <p>As​ a​ passionate​ and​ dedicated​ 3D​ Modeling/Texturing​ artist,​ I​ bring​ a​ fresh
+                        perspective,​ creativity,​ and​ a​ hunger​ to​ learn​ and​ grow​ within​ the​ industry.​
+                        With​ a​ solid​ foundation​ in​ design​ principles​ and​ a​ keen​ eye​ for​ detail,​ I​ am​
+                        committed​ to​ producing​ high​ quality​ visual​ content​ that​ exceeds​ client​
+                        expectations​.</p>
+                </div>
+            </div>
+            <div class="item">
+                <div class="profile-left">
+                    <img src="./assets/images/profile_image/shadab-arif.png" alt="Asif Arif">
+                </div>
+                <div class="profile-right">
+                    <h1>THE TEAM JARVIS</h1>
+                    <h2>Shadab Arif</h2>
+                    <h3>Executive Client Servicing</h3>
+                    <p>​At Jarvis Communications, ​my role is serving as the primary point of contact between
+                        clients and the company.​ Developing and maintaining strong, long-lasting client
+                        relationships by understanding their needs and providing exceptional service.​ Understanding
+                        client requirements and communicating them to internal teams to ensure service delivery
+                        meets expectations.​Addressing client issues, concerns or feedback and facilitating quick
+                        and efficient resolutions.​Working together with cross-functional teams to ensure the
+                        seamless delivery of services.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="profile-container-phone">
+        <div class="profile-field">
+            <div class="profile-field-img">
+                <img src="./assets/images/profile_image/asif.png" alt="">
+            </div>
+            <div class="profile-field-content">
+                <h2>ASIF ARIF</h2>
+                <h3>Chief Ideator & Nurturer</h3>
+            </div>
+        </div>
+        <div class="profile-field">
+            <div class="profile-field-img">
+                <img src="./assets/images/profile_image/aftab.png" alt="">
+            </div>
+            <div class="profile-field-content">
+                <h2>AFTAB ARIF</h2>
+                <h3>Video Content Creator</h3>
+            </div>
+        </div>
+        <div class="profile-field">
+            <div class="profile-field-img">
+                <img src="./assets/images/profile_image/suraj.png" alt="">
+            </div>
+            <div class="profile-field-content">
+                <h2>SURAJ RANA</h2>
+                <h3>3d Visualizer</h3>
+            </div>
+        </div>
+        <div class="profile-field">
+            <div class="profile-field-img">
+                <img src="./assets/images/profile_image/MRITUNJAY YADAV.png" alt="">
+            </div>
+            <div class="profile-field-content">
+                <h2>MRITUNJAY YADAV</h2>
+                <h3>3D Visualizer - Design & Development</h3>
+            </div>
+        </div>
+        <div class="profile-field">
+            <div class="profile-field-img">
+                <img src="./assets/images/profile_image/shadab-arif.png" alt="">
+            </div>
+            <div class="profile-field-content">
+                <h2>Shadab Arif</h2>
+                <h3>Executive Client Servicing</h3>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Contact -->
+    <div class="contact-container" id="contact">
+        <div class="contact-left">
+            <h1>Contact</h1>
+        </div>
+        <div class="contact-right">
+            <div class="contact-right-top">
+                <div class="contact-right-top-left">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <p>D2 Ground Floor, Sai Kunj, New Palam Vihar Phase 3, Opposite Mother Dairy, Gurugram
+                            122017</p>
+                    </div>
+                    <div><i class="fa-solid fa-envelope"></i>
+                        <p>info@jarviscommunications.in</p>
+                    </div>
+                    <div><i class="fa-solid fa-envelope"></i>
+                        <p>asif@jarviscommunications.in</p>
+                    </div>
+                    <div><i class="fa-solid fa-phone"></i>
+                        <p>+91 - 98991 57070</p>
+                    </div>
+
+                </div>
+                <div class="contact-right-top-right">
+                    <p><iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.8395643835365!2d77.0313419!3d28.5144743!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1b0c6f16d1b9%3A0xddc2f7a6ac78f0f!2sMOTHER%20DAIRY%20SHOP%20NO%2042946!5e0!3m2!1sen!2sin!4v1746463614777!5m2!1sen!2sin"
+                            style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe></p>
+                </div>
+            </div>
+            <div class="contact-right-bottom">
+                <a href="https://www.facebook.com/jarviscommunications"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/jarviscommunications/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/99883437/admin/page-posts/published/"><i
+                        class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+
+
+    <!-- script -->
+    <script src="./assets/script.js"></script>
+
+    <!-- JQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!-- OwlCarousel -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+        integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+    <script>
+
+        //Profile
+
+        $(document).ready(function () {
+            var $carousel = $("#profileContainer .owl-carousel");
+
+            // Initialize carousel with autoplay disabled
+            $carousel.owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                autoplay: false, // Start autoplay manually
+                autoplayTimeout: 3000,
+                autoHeight: true,
+                autoplayHoverPause: true,
+                responsive: {
+                    0: { items: 1 },
+                    768: { items: 1 },
+                    1024: { items: 1 }
+                }
+            });
+
+            // Use Intersection Observer to detect when visible
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && window.innerWidth >= 1024) {
+                        // Start autoplay when in view and desktop
+                        $carousel.trigger('play.owl.autoplay', [3000]);
+                        observer.unobserve(entry.target); // Only trigger once
+                    }
+                });
+            }, {
+                threshold: 0.5 // 50% visible
+            });
+
+            observer.observe(document.querySelector("#profileContainer .owl-carousel"));
+        });
+
+        // work
+
+        $(document).ready(function () {
+            $(".work-container .owl-carousel").owlCarousel({
+                loop: true,
+                margin: 30,
+                nav: true,
+                autoplay: true,
+                autoplayTimeout: 3000,
+                autoplayHoverPause: true,
+                responsive: {
+                    0: { items: 1 },
+                    900: { items: 2 },
+                    1300: { items: 3 }
+                }
+            });
+        });
+
+        // Work2
+
+        function updateScale2() {
+            setTimeout(() => {
+                const $items = $('#work2 .owl-item');
+                $items.removeClass('scale-up scale-down');
+                const activeItems = $('#work2 .owl-item.active');
+                activeItems.addClass('scale-down');
+                const centerIndex = Math.floor(activeItems.length / 2);
+                activeItems.eq(centerIndex).removeClass('scale-down').addClass('scale-up');
+            }, 50);
+        }
+
+        const workCarousel = $('#work2 .owl-carousel').owlCarousel({
+            loop: true,
+            margin: 10,
+            nav: true,
+            autoplay: true,
+            autoplayTimeout: 3000,
+            autoplayHoverPause: true,
+            responsive: {
+                0: { items: 1 },
+                600: { items: 3 },
+                1000: { items: 3 }
+            },
+            onInitialized: updateScale2,
+            onChanged: updateScale2,
+            onTranslated: updateScale2
+        });
+    </script>
+
+    </script>
+</body>
+
+</html>
